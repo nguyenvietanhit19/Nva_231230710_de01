@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvacreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvacreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvaindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvaindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvadelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvadelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvadetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvadetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\views\\nvahome\\nvacontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\views\\nvahome\\nvacontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvaedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\views\\nvacomputers\\nvaedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\views\\shared\\_nvalayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\views\\shared\\_nvalayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\controllers\\nvahomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\controllers\\nvahomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\controllers\\nvacomputerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\controllers\\nvacomputerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\models\\nvacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\models\\nvacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|d:\\k\u00EC 1 n\u0103m 3\\laptrinhweb\\nguyenvietanh_231230710_de01\\nguyenvietanh_231230710_de01\\models\\nvacomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E068191-03BB-4C36-8563-BBBD3EA78D41}|NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01.csproj|solutionrelative:nguyenvietanh_231230710_de01\\models\\nvacomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 250,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NvaContact.cshtml",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaHome\\NvaContact.cshtml",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Views\\NvaHome\\NvaContact.cshtml",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaHome\\NvaContact.cshtml",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Views\\NvaHome\\NvaContact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:50:06.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NvaIndex.cshtml",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaIndex.cshtml",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaIndex.cshtml",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaIndex.cshtml*",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaIndex.cshtml*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:27:02.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NvaEdit.cshtml",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaEdit.cshtml",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaEdit.cshtml",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaEdit.cshtml",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaEdit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:26:51.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NvaDetails.cshtml",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDetails.cshtml",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDetails.cshtml",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDetails.cshtml",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDetails.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:26:20.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NvaDelete.cshtml",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDelete.cshtml",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDelete.cshtml",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDelete.cshtml",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaDelete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:22:16.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NvaCreate.cshtml",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaCreate.cshtml",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaCreate.cshtml",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaCreate.cshtml",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Views\\NvaComputers\\NvaCreate.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T01:25:19.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NvaComputersController.cs",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Controllers\\NvaComputersController.cs",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Controllers\\NvaComputersController.cs",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Controllers\\NvaComputersController.cs",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Controllers\\NvaComputersController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAADwv4YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:16:27.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\appsettings.json",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\appsettings.json",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\appsettings.json",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T01:08:12.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NvaContext.cs",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Models\\NvaContext.cs",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Models\\NvaContext.cs",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Models\\NvaContext.cs",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Models\\NvaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:06:51.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Program.cs",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Program.cs",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Program.cs",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:52:03.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_nvaLayout.cshtml",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\Shared\\_nvaLayout.cshtml",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Views\\Shared\\_nvaLayout.cshtml",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Views\\Shared\\_nvaLayout.cshtml",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Views\\Shared\\_nvaLayout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T00:46:00.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NvaHomeController.cs",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Controllers\\NvaHomeController.cs",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Controllers\\NvaHomeController.cs",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Controllers\\NvaHomeController.cs",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Controllers\\NvaHomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:45:01.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NvaComputer.cs",
+              "DocumentMoniker": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Models\\NvaComputer.cs",
+              "RelativeDocumentMoniker": "NguyenVietAnh_231230710_de01\\Models\\NvaComputer.cs",
+              "ToolTip": "D:\\K\u00EC 1 n\u0103m 3\\LapTrinhWeb\\NguyenVietAnh_231230710_de01\\NguyenVietAnh_231230710_de01\\Models\\NvaComputer.cs",
+              "RelativeToolTip": "NguyenVietAnh_231230710_de01\\Models\\NvaComputer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:44.992Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

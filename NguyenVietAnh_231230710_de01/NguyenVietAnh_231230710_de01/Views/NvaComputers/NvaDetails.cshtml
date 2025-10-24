@@ -1,0 +1,42 @@
+﻿@model NguyenVietAnh_231230710_de01.Models.NvaComputer
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>NvaComputer</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.nvaComName)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.nvaComName)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.nvaComPrice)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.nvaComPrice)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.nvaComImage)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.nvaComImage)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.nvaComStatus)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.nvaComStatus)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="NvaEdit" asp-route-id="@Model?.nvaComId">Edit</a> |
+    <a asp-action="NvaIndex">Back to List</a>
+</div>

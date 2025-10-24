@@ -1,0 +1,59 @@
+﻿@model IEnumerable<NguyenVietAnh_231230710_de01.Models.NvaComputer>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="NvaCreate" class="btn btn-primary">Thêm</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.nvaComName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.nvaComPrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.nvaComImage)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.nvaComStatus) 
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.nvaComName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.nvaComPrice)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.nvaComImage)
+            </td>
+            <td>
+                    @if (item.nvaComStatus)
+                    {
+                        <span>Còn hàng</span>
+                    } else
+                    {
+                        <span>Hết hàng</span>
+                    }
+                </td>
+            <td>
+                    <a asp-action="NvaEdit" asp-route-id="@item.nvaComId" class="btn btn-primary">Sửa</a> |
+                    <a asp-action="NvaDetails" asp-route-id="@item.nvaComId" class="btn btn-primary">Xem</a> |
+                    <a asp-action="NvaDelete" asp-route-id="@item.nvaComId" class="btn btn-primary">Xóa</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
